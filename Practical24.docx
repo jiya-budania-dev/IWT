@@ -1,0 +1,13 @@
+Project structure
+my-project/
+ |-- index.html
+ |-- css/style.css
+ |-- images/ (hero.jpg, favicon.png)
+
+
+  Testing and deployment steps
+1. Validate HTML and CSS using the W3C validators.
+2. Test on Chrome, Firefox and Edge and on mobile/tablet sizes (DevTools).
+3. Run Lighthouse and fix performance/accessibility issues (compress images, add alt text).
+4. Push to GitHub and enable GitHub Pages (Settings > Pages > main branch / root).
+5. Open the live URL: https://<username>.github.io/my-project/
