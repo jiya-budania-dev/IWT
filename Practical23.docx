@@ -1,0 +1,24 @@
+Procedure
+1. Update content: edit index.html (e.g. new event date, new news item).
+2. Check links: use W3C Link Checker (https://validator.w3.org/checklink) or
+   the Console tab in DevTools to find 404 errors.
+3. Fix broken links (example below).
+4. Validate HTML (validator.w3.org) and CSS (jigsaw.w3.org/css-validator).
+5. Verify accessibility using Lighthouse > Accessibility and check alt text, labels, contrast.
+6. Test responsiveness using DevTools Device Toolbar (mobile, tablet, desktop).
+7. Publish the changes:
+ 
+   git add .
+   git commit -m "Updated content and fixed broken links"
+   git push origin main
+ 
+8. Open the GitHub Pages URL and confirm that the changes are live.
+Example fix (index.html)
+<!-- Before -->
+<p>Check our <a href="evnts.html">events</a>.</p>
+<img src="images/banner.jpg">
+ 
+<!-- After -->
+<p>Check our <a href="events.html">events</a>.</p>              <!-- link corrected -->
+<img src="images/banner.jpg" alt="College banner" width="800">   <!-- alt text added -->
+<p>Last updated: 29 November 2026</p>                            <!-- content updated -->
