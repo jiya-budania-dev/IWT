@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+}
+
+.profile {
+    background-color: white;
+    padding: 15px;
+    margin: 20px;
+}
+
+.highlight {
+    color: darkred;
+    font-weight: bold;
+}
+
+#course {
+    color: blue;
+}
+
+input[type="text"] {
+    padding: 8px;
+    border: 1px solid gray;
+}
+
+.profile h2 {
+    color: darkred;
+}
+
+footer {
+    text-align: center;
+}
