@@ -1,52 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accessible Student Portal</title>
-  <style>
-    body { font-family: Arial, sans-serif; line-height: 1.6; font-size: 18px; }
-    .skip { position: absolute; left: -999px; }
-    .skip:focus { left: 10px; top: 10px; background: yellow; padding: 6px; }
-    a:focus, button:focus, input:focus, select:focus { outline: 3px solid #ff9800; }
-    nav a { margin-right: 15px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal | Chitkara University</title>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to main content</a>
- 
-  <header>
-    <h1>Student Portal</h1>
-    <nav aria-label="Main navigation">
-      <a href="#main">Home</a>
-      <a href="#form">Registration</a>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <h2>Student Portal</h2>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a> |
+        <a href="#academics">Academics</a> |
+        <a href="#feedback">Feedback</a>
     </nav>
-  </header>
- 
-  <main id="main">
-    <img src="images/campus.jpg" alt="Chitkara University campus building with a garden in front" width="400">
- 
-    <section id="form" aria-labelledby="reg-title">
-      <h2 id="reg-title">Registration</h2>
-      <form action="#" method="post">
-        <label for="n">Full name (required)</label><br>
-        <input type="text" id="n" name="n" required aria-required="true"><br>
- 
-        <label for="e">Email address</label><br>
-        <input type="email" id="e" name="e" aria-describedby="ehelp"><br>
-        <small id="ehelp">We will only use this to contact you.</small><br>
- 
-        <fieldset>
-          <legend>Select your branch</legend>
-          <input type="radio" id="cse" name="b" value="cse"><label for="cse">CSE</label>
-          <input type="radio" id="ece" name="b" value="ece"><label for="ece">ECE</label>
-        </fieldset>
- 
-        <button type="submit">Register</button>
-      </form>
-    </section>
-  </main>
- 
-  <footer><p>&copy; 2026 Student Portal</p></footer>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to the Student Portal</h2>
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Chitkara_University,_Punjab_main_internal_road.jpg?width=700"
+                alt="Campus buildings and internal road at Chitkara University, Punjab"
+                width="350">
+
+            <p>Access your academic information and university updates.</p>
+        </section>
+
+        <section id="academics">
+            <h2>Academic Details</h2>
+            <p><strong>Course:</strong> B.Tech</p>
+            <p><strong>Department:</strong> Computer Science</p>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+
+            <form>
+                <label for="student">Student Name:</label><br>
+                <input type="text" id="student" name="student" required>
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="message">Your Feedback:</label><br>
+                <textarea id="message" name="message"
+                          rows="3" required></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University</p>
+    </footer>
+
 </body>
 </html>
