@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    color: darkred;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    margin: 25px auto;
+}
+
+.food {
+    background-color: white;
+    width: 220px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    flex: 1 1 200px;
+    max-width: 250px;
+}
+
+.food img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.food h3 {
+    color: #333;
+}
+
+.food p {
+    color: darkred;
+    font-weight: bold;
+}
