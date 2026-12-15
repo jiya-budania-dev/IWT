@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    text-align: center;
+    margin: 20px;
+}
+
+header {
+    background-color: darkred;
+    color: white;
+    padding: 15px;
+}
+
+h2::before {
+    content: "★ ";
+    color: orange;
+}
+
+h2::after {
+    content: " ★";
+    color: orange;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px;
+}
+
+.item {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    width: 200px;
+}
+
+.item:hover {
+    background-color: #ffe5cc;
+    border-color: darkred;
+}
+
+.item h3 {
+    color: darkred;
+}
+
+.item span {
+    font-weight: bold;
+}
+
+button {
+    background-color: darkred;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+a:hover {
+    color: darkred;
+}
+
+a:visited {
+    color: purple;
+}
+
+footer p::before {
+    content: "♥ ";
+    color: red;
+}
