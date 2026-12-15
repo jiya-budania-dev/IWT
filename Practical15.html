@@ -1,36 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Daily News</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: Arial, sans-serif; font-size: 1rem; }
-    header { background: #222; color: white; text-align: center; padding: 5vh 2vw; }
-    .container { display: flex; flex-wrap: wrap; padding: 2%; }
-    .news { width: 100%; padding: 1em; border-bottom: 1px solid #ccc; }       /* mobile: 1 column */
-    .news h2 { font-size: 1.3rem; }
- 
-    @media (min-width: 600px) {          /* tablet: 2 columns */
-      .news { width: 50%; }
-      header { background: #004d99; }
-    }
-    @media (min-width: 992px) {          /* desktop: 3 columns */
-      .news { width: 33.33%; }
-      header { background: #006600; }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Today</title>
+    <link rel="stylesheet" href="Experiment15.css">
 </head>
 <body>
-  <header><h1>Daily News Portal</h1></header>
-  <div class="container">
-    <div class="news"><h2>Technology</h2><p>New AI tools are changing how students learn.</p></div>
-    <div class="news"><h2>Sports</h2><p>Local team wins the inter-college championship.</p></div>
-    <div class="news"><h2>Education</h2><p>University announces new skill-based courses.</p></div>
-    <div class="news"><h2>Science</h2><p>Researchers develop a low-cost water purifier.</p></div>
-    <div class="news"><h2>Campus</h2><p>Annual fest registrations are now open.</p></div>
-    <div class="news"><h2>Weather</h2><p>Cold wave expected over the weekend.</p></div>
-  </div>
+
+    <header>
+        <h1>NEWS TODAY</h1>
+        <p>Your Daily News Update</p>
+    </header>
+
+    <nav>
+        <a href="#national">National</a>
+        <a href="#sports">Sports</a>
+        <a href="#technology">Technology</a>
+        <a href="#education">Education</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="news" id="national">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=500"
+                 alt="Newspapers">
+            <h2>National News</h2>
+            <p>Read the latest updates and important events from across the country.</p>
+        </section>
+
+        <section class="news" id="sports">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500"
+                 alt="Athlete running on a track">
+            <h2>Sports News</h2>
+            <p>Stay updated with sports events, competitions and achievements.</p>
+        </section>
+
+        <section class="news" id="technology">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500"
+                 alt="Electronic technology components">
+            <h2>Technology News</h2>
+            <p>Explore new innovations and developments in technology.</p>
+        </section>
+
+        <section class="news" id="education">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500"
+                 alt="Student studying at a desk">
+            <h2>Education News</h2>
+            <p>Discover educational updates, examinations and opportunities.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 News Today. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
