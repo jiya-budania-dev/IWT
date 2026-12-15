@@ -1,35 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Registration with Validation</title>
+    <title>Student Registration</title>
 </head>
 <body>
-  <h1>Student Registration</h1>
-  <form action="#" method="post">
-    <label>Name:</label>
-    <input type="text" name="name" required minlength="3" maxlength="30"
-           pattern="[A-Za-z ]+" title="Only alphabets are allowed"><br><br>
- 
-    <label>Email:</label>
-    <input type="email" name="email" required><br><br>
- 
-    <label>Mobile:</label>
-    <input type="tel" name="mobile" required pattern="[6-9][0-9]{9}"
-           title="Enter a valid 10-digit mobile number"><br><br>
- 
-    <label>Age:</label>
-    <input type="number" name="age" min="16" max="30" required><br><br>
- 
-    <label>Date of Birth:</label>
-    <input type="date" name="dob" min="1995-01-01" max="2010-12-31" required><br><br>
- 
-    <label>Password:</label>
-    <input type="password" name="pass" required minlength="8" maxlength="16"><br><br>
- 
-    <input type="checkbox" required> I agree to the terms and conditions<br><br>
- 
-    <input type="submit" value="Submit">
-  </form>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required minlength="3"
+               maxlength="30" pattern="[A-Za-z ]+"
+               title="Enter a name using letters only"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required
+               minlength="8" maxlength="15"><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" min="17" max="30" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Course:</label><br>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option>BCA</option>
+            <option>B.Tech</option>
+            <option>BBA</option>
+            <option>MCA</option>
+        </select><br><br>
+
+        <label>Interests:</label><br>
+        <input type="checkbox" name="interest" value="Sports"> Sports
+        <input type="checkbox" name="interest" value="Music"> Music
+        <input type="checkbox" name="interest" value="Reading"> Reading
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="3" cols="30"
+                  required minlength="10" maxlength="100"></textarea>
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob" min="1996-01-01"
+               max="2009-12-31" required><br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
 </body>
 </html>
